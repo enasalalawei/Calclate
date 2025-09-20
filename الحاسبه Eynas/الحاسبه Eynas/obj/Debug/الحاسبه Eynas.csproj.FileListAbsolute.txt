@@ -1,0 +1,18 @@
+D:\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.exe.config
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.csprojResolveAssemblyReference.cache
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه_Eynas.Form1.resources
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه_Eynas.Properties.Resources.resources
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.csproj.GenerateResource.Cache
+D:\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.exe
+D:\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.pdb
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.exe
+D:\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.pdb
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.exe.config
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.exe
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.pdb
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.exe
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\bin\Debug\الحاسبه Eynas.pdb
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.csprojResolveAssemblyReference.cache
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه_Eynas.Form1.resources
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه_Eynas.Properties.Resources.resources
+D:\تكاليف\الحاسبه Eynas\الحاسبه Eynas\obj\Debug\الحاسبه Eynas.csproj.GenerateResource.Cache
